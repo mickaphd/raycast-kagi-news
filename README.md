@@ -2,6 +2,8 @@
 
 Read and explore Kagi News articles and sources seamlessly in Raycast.
 
+<a href="https://www.raycast.com/mickaphd/kagi-news" title="Install kagi-news Raycast Extension"><img src="https://www.raycast.com/mickaphd/kagi-news/install_button@2x.png?v=1.1" height="64" style="height: 64px;" alt="" /></a>
+
 ## Features
 
 - Ask Kagi News questions directly in Raycast AI (@Kagi News): browse a category or search across all dates in natural language.  
@@ -12,12 +14,10 @@ Read and explore Kagi News articles and sources seamlessly in Raycast.
 - The Time Travel command enables browsing the Kagi News archives for earlier dates.  
 - A favorites system simplifies access to categories of interest.  
 - Historical events and figures are featured in the Today in History category.  
-- Two Headlines widgets keep the top stories of your favorite categories one glance away.  
 - Supports more than 25 languages.
 
 ## Usage
 
 - Open Raycast, type "Daily/Kagi News," select a category, and browse articles. 
 - To access the archives, open the Time Travel command, enter a date, select a batch, and browse the articles.
-- Add the Headlines widgets from Raycast's Manage Widgets, then pick each widget's category in its settings.
 - Use the settings to choose your preferred language and the sections you wish to display.
